@@ -1,0 +1,6 @@
+{"channel": 115, "x": 10, "y": 0, "z": 0, "sensorTicks": 10000, "receivedUptime": 1.0, "report": "AQoAAAAAAAAAAAAAAMQJAAAAAAAQJwAAAAAAAA=="}
+{"channel": 122, "x": -2, "y": 0, "z": 0, "sensorTicks": 10000, "receivedUptime": 1.001, "report": "Af7///8AAAAAAAAAAMQJAAAAAQAQJwAAAAAAAA=="}
+{"channel": 115, "x": 11, "y": 0, "z": 0, "sensorTicks": 12500, "receivedUptime": 1.002, "report": "AQsAAAAAAAAAAAAAAMQJAAAAAgDUMAAAAAAAAA=="}
+{"channel": 122, "x": -1, "y": 0, "z": 0, "sensorTicks": 13750, "receivedUptime": 1.003, "report": "Af////8AAAAAAAAAAMQJAAAAAwC2NQAAAAAAAA=="}
+{"channel": 115, "x": 12, "y": 0, "z": 0, "sensorTicks": 15000, "receivedUptime": 1.004, "report": "AQwAAAAAAAAAAAAAAMQJAAAABACYOgAAAAAAAA=="}
+{"channel": 122, "x": 3, "y": 0, "z": 0, "sensorTicks": 15000, "receivedUptime": 1.005, "report": "AQMAAAAAAAAAAAAAAMQJAAAABQCYOgAAAAAAAA=="}
